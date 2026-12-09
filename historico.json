@@ -7639,5 +7639,14 @@
     "precioOnzaEur": 3482.72,
     "origen": "goldprice.dev",
     "computedAt": "2026-12-09T16:07:18Z"
+  },
+  {
+    "fecha": "2026-12-09",
+    "hora": "18:00",
+    "timestamp": "2026-12-09T18:00:00Z",
+    "precioGramoEur": 111.92,
+    "precioOnzaEur": 3481.1,
+    "origen": "goldprice.dev",
+    "computedAt": "2026-12-09T18:07:19Z"
   }
 ]
